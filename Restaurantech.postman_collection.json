@@ -1,0 +1,54 @@
+{
+	"info": {
+		"_postman_id": "68bf1ad0-76cd-4f39-87a4-76791aaa039e",
+		"name": "Restaurantech",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31735678"
+	},
+	"item": [
+		{
+			"name": "clientes",
+			"item": [
+				{
+					"name": "/v1/clientes OK",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"nome\": \"Joao Antonio\",\r\n  \"email\": \"joao@example.com\",\r\n  \"login\": \"joaoA\",\r\n  \"senha\": \"123456\",\r\n  \"endereco\": {\r\n    \"logradouro\": \"Rua Fiap\",\r\n    \"numero\": 100,\r\n    \"complemento\": \"Ap 12\",\r\n    \"bairro\": \"Vila Leopoldina\",\r\n    \"cep\": \"05305-000\",\r\n    \"cidade\": \"São Paulo\",\r\n    \"estado\": \"SP\"\r\n  }\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8080/v1/clientes",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"v1",
+								"clientes"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

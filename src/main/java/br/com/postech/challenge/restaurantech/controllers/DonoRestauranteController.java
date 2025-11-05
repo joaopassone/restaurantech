@@ -64,7 +64,7 @@ public class DonoRestauranteController {
         return ResponseEntity.ok(donoRestaurante);
     }
 
-    @GetMapping("/busca/{name}")
+    @GetMapping("/busca")
     public ResponseEntity<List<DonoRestauranteGetDTO>> findDonoRestauranteByName(
         @RequestParam() String name
     ) {

@@ -64,7 +64,7 @@ public class ClienteController {
         return ResponseEntity.ok(cliente);
     }
 
-    @GetMapping("/busca/{name}")
+    @GetMapping("/busca")
     public ResponseEntity<List<ClienteGetDTO>> findClienteByName(
         @RequestParam() String name
     ) {
